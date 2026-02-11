@@ -23,7 +23,7 @@ export default function Card({
         </p>
       )}
       {href && (
-        <p className="mt-4 text-sm font-medium text-[#18453B] opacity-0 transition group-hover:opacity-100">
+        <p className="mt-4 text-sm font-medium text-[#18453B] underline decoration-[#18453B]/40 underline-offset-4 opacity-0 transition group-hover:opacity-100">
           Open →
         </p>
       )}

@@ -1,128 +1,218 @@
 [
   {
-    "id": "akinyemi2025_frontiers_1710969",
+    "id": "akinyemi-2025-frontiers-beyond-farm",
+    "type": "journal-article",
+    "year": 2025,
     "title": "Beyond the farm: Stakeholder perspectives on precision livestock farming in the swine industry",
     "authors": "Akinyemi, B. E., Jessiman, L., Turner, S. P., & Siegford, J. M.",
-    "year": 2025,
     "venue": "Frontiers in Animal Science, 6, 1710969",
-    "doiUrl": "https://doi.org/10.3389/fanim.2025.1710969",
-    "abstract": ""
+    "url": "https://doi.org/10.3389/fanim.2025.1710969"
   },
   {
-    "id": "akinyemi2025_smartatech_100839",
+    "id": "akinyemi-2025-sat-sem-usage",
+    "type": "journal-article",
+    "year": 2025,
     "title": "Precision livestock farming usage among a subset of U.S. swine producers: Insights through a structural equation modeling approach",
     "authors": "Akinyemi, B. E., Siegford, J. M., Jessiman, L., Turner, S. P., Johnson, A. K., & Akaichi, F.",
-    "year": 2025,
     "venue": "Smart Agricultural Technology, 10, 100839",
-    "doiUrl": "https://doi.org/10.1016/j.atech.2025.100839",
-    "abstract": ""
+    "url": "https://doi.org/10.1016/j.atech.2025.100839"
   },
   {
-    "id": "yusuf2024_springer_climate_18_1",
+    "id": "yusuf-2024-springer-scientometric",
+    "type": "book-chapter",
+    "year": 2024,
     "title": "Evolutionary trends in climate change adaptation and mitigation research in agriculture and social sciences: A scientometric review",
     "authors": "Yusuf, S. F. G., Akinyemi, B. E., & Popoola, O. O.",
-    "year": 2024,
-    "venue": "In W. Leal Filho et al. (Eds.), University initiatives on climate change education and research. Springer",
-    "doiUrl": "https://doi.org/10.1007/978-3-031-25960-9_18-1",
-    "abstract": ""
+    "venue": "In W. Leal Filho, M. Sima, A. Lange Salvia, M. Kovaleva, & E. Manolas (Eds.), University initiatives on climate change education and research. Springer",
+    "url": "https://doi.org/10.1007/978-3-031-25960-9_18-1"
   },
   {
-    "id": "akinyemi2023_animals_13182900",
+    "id": "akinyemi-2023-animals-qmethod",
+    "type": "journal-article",
+    "year": 2023,
     "title": "Swine industry stakeholder perceptions of precision livestock farming technology: A Q-methodology study",
     "authors": "Akinyemi, B. E., Akaichi, F., Siegford, J. M., & Turner, S. P.",
-    "year": 2023,
     "venue": "Animals, 13(18)",
-    "doiUrl": "https://doi.org/10.3390/ani13182900",
-    "abstract": ""
+    "url": "https://doi.org/10.3390/ani13182900"
   },
   {
-    "id": "yusuf2023_jscires_beekeeping",
+    "id": "yusuf-2023-jscires-beekeeping",
+    "type": "journal-article",
+    "year": 2023,
     "title": "Mapping the conceptual structure of beekeeping from 1980 to 2020",
     "authors": "Yusuf, S. F. G., Akinyemi, B. E., & Popoola, O. O.",
-    "year": 2023,
     "venue": "Journal of Scientometric Research, 12(1), 187–196",
-    "doiUrl": "",
-    "abstract": ""
+    "url": null
   },
   {
-    "id": "akinyemi2023_frontiers_1150528",
+    "id": "akinyemi-2023-frontiers-qualitative",
+    "type": "journal-article",
+    "year": 2023,
     "title": "Precision livestock farming: A qualitative exploration of swine industry stakeholders",
     "authors": "Akinyemi, B. E., Vigors, B., Turner, S. P., Akaichi, F., Benjamin, M., Johnson, A. K., Pairis-Garcia, M. D., Rozeboom, D. W., Steibel, J. P., Thompson, D. P., Zangaro, C., & Siegford, J. M.",
-    "year": 2023,
     "venue": "Frontiers in Animal Science, 4, 1150528",
-    "doiUrl": "https://doi.org/10.3389/fanim.2023.1150528",
-    "abstract": ""
+    "url": "https://doi.org/10.3389/fanim.2023.1150528"
   },
   {
-    "id": "hedhili2022_cahiers_foodhabits",
+    "id": "hedhili-2022-cahiers-moringa-beliefs",
+    "type": "journal-article",
+    "year": 2022,
     "title": "Food habits and beliefs about Moringa oleifera among South African student mothers: A qualitative study",
     "authors": "Hedhili, A., Akinyemi, B. E., Otunola, G. A., Husson, F., & Valentin, D.",
-    "year": 2022,
     "venue": "Cahiers Agricultures, 31, 1–8",
-    "doiUrl": "",
-    "abstract": ""
+    "url": null
   },
   {
-    "id": "hedhili2022_sajb_147_153",
+    "id": "hedhili-2022-sajb-moringa-survey",
+    "type": "journal-article",
+    "year": 2022,
     "title": "Moringa oleifera Lam: A comparative survey on consumer knowledge, usage, and belief in Africa and India",
     "authors": "Hedhili, A., Akinyemi, B. E., Otunola, G. A., Ashie-Nikoi, P. A., Kulkami, M., Husson, F., & Valentin, D.",
-    "year": 2022,
     "venue": "South African Journal of Botany, 147, 153–162",
-    "doiUrl": "",
-    "abstract": ""
+    "url": null
   },
   {
-    "id": "mtintsilana2021_ijccsmm_13_1",
+    "id": "mtintsilana-2021-ijccsma-climate-adaptation",
+    "type": "journal-article",
+    "year": 2021,
     "title": "Determinants of adaptation to climate variability among farming households in Tyhume Valley communities, Eastern Cape Province, South Africa",
     "authors": "Mtintsilana, O., Akinyemi, B. E., & Zhou, L.",
-    "year": 2021,
     "venue": "International Journal of Climate Change Strategies and Management, 13(1), 1–16",
-    "doiUrl": "",
-    "abstract": ""
+    "url": null
   },
   {
-    "id": "mabohlo2021_ijcc_13_1_111",
+    "id": "mabohlo-2021-ijcc-irrigation-adoption",
+    "type": "journal-article",
+    "year": 2021,
     "title": "Drivers of irrigation technology adoption among smallholder farmers in Keiskammahoek, South Africa",
     "authors": "Mabohlo, S., Akinyemi, B. E., & Mushunje, A.",
-    "year": 2021,
     "venue": "International Journal of Climate Change, 13(1), 111–120",
-    "doiUrl": "",
-    "abstract": ""
+    "url": null
   },
   {
-    "id": "hedhili2021_sajb_138_406",
+    "id": "hedhili-2021-sajb-biscuits",
+    "type": "journal-article",
+    "year": 2021,
     "title": "Moringa oleifera-supplemented biscuits: Nutritional values and consumer segmentation",
     "authors": "Hedhili, A., Lubbers, S., Bou-Maroun, E., Griffon, F., Akinyemi, B. E., Husson, F., & Valentin, D.",
-    "year": 2021,
     "venue": "South African Journal of Botany, 138, 406–414",
-    "doiUrl": "",
-    "abstract": ""
+    "url": null
   },
   {
-    "id": "akinyemi2020_cogent_mobilemoney_1815963",
+    "id": "akinyemi-2020-cogent-mobile-money",
+    "type": "journal-article",
+    "year": 2020,
     "title": "Determinants of mobile money technology adoption in rural areas of Africa",
     "authors": "Akinyemi, B. E., & Mushunje, A.",
-    "year": 2020,
     "venue": "Cogent Social Sciences, 6(1), 1815963",
-    "doiUrl": "https://doi.org/10.1080/23311886.2020.1815963",
-    "abstract": ""
+    "url": "https://doi.org/10.1080/23311886.2020.1815963"
   },
   {
-    "id": "akinyemi2020_koedoe_a1571",
+    "id": "akinyemi-2020-koedoe-ecotourism",
+    "type": "journal-article",
+    "year": 2020,
     "title": "Community-based ecotourism project in communities adjacent to the Addo Elephant National Park: Will households pay for it?",
     "authors": "Akinyemi, B. E., & Mushunje, A.",
-    "year": 2020,
     "venue": "Koedoe, 62(1), a1571",
-    "doiUrl": "https://doi.org/10.4102/koedoe.v62i1.1571",
-    "abstract": ""
+    "url": "https://doi.org/10.4102/koedoe.v62i1.1571"
   },
   {
-    "id": "akinyemi2019_cogent_land_1663691",
+    "id": "akinyemi-2019-cogent-land-ownership",
+    "type": "journal-article",
+    "year": 2019,
     "title": "Land ownership and usage for agriculture: Empirical evidence from South African living conditions survey",
     "authors": "Akinyemi, B. E., & Mushunje, A.",
-    "year": 2019,
     "venue": "Cogent Social Sciences, 5(1), 1663691",
-    "doiUrl": "https://doi.org/10.1080/23311886.2019.1663691",
-    "abstract": ""
+    "url": "https://doi.org/10.1080/23311886.2019.1663691"
+  },
+  {
+    "id": "akinyemi-2018-ijer-ecotourism-attributes",
+    "type": "journal-article",
+    "year": 2018,
+    "title": "Visitors’ willingness to pay for attributes of ecotourism in protected areas in Eastern Cape Province",
+    "authors": "Akinyemi, B. E., & Mushunje, A.",
+    "venue": "International Journal of Economic Research, 15(3), 839–855",
+    "url": null
+  },
+  {
+    "id": "sikundla-2018-cogent-mobile-phone-marketing",
+    "type": "journal-article",
+    "year": 2018,
+    "title": "Socioeconomic drivers of mobile phone adoption for marketing among smallholder irrigation farmers in South Africa",
+    "authors": "Sikundla, T., Mushunje, A., & Akinyemi, B. E.",
+    "venue": "Cogent Social Sciences, 4(1), 1509418",
+    "url": "https://doi.org/10.1080/23311886.2018.1509418"
+  },
+  {
+    "id": "akinyemi-2018-cogent-potable-water",
+    "type": "journal-article",
+    "year": 2018,
+    "title": "Factors explaining household payment for potable water in South Africa",
+    "authors": "Akinyemi, B. E., Mushunje, A., & Fashogbon, A. E.",
+    "venue": "Cogent Social Sciences, 4(1), 1542959",
+    "url": "https://doi.org/10.1080/23311886.2018.1542959"
+  },
+  {
+    "id": "mukarumbwa-2018-ijds-market-channel",
+    "type": "journal-article",
+    "year": 2018,
+    "title": "Analysis of factors that influence market channel choice of smallholder vegetable farmers in Mashonaland East Province of Zimbabwe",
+    "authors": "Mukarumbwa, P., Mushunje, A., Taruvinga, A., Akinyemi, B. E., & Ngarava, S.",
+    "venue": "International Journal of Development and Sustainability, 7(2), 734–754",
+    "url": null
+  },
+  {
+    "id": "akinyemi-2017-ijaber-neet",
+    "type": "journal-article",
+    "year": 2017,
+    "title": "Born free but ‘NEET’: Determinants of rural youth’s participation in agricultural activities in Eastern Cape Province, South Africa",
+    "authors": "Akinyemi, B. E., & Mushunje, A.",
+    "venue": "International Journal of Applied Business and Economic Research, 15(19), 521–533",
+    "url": null
+  },
+  {
+    "id": "mukarumbwa-2017-ijds-postharvest",
+    "type": "journal-article",
+    "year": 2017,
+    "title": "Factors influencing number of post-harvest practices adopted by smallholder vegetable farmers in Mashonaland East Province of Zimbabwe",
+    "authors": "Mukarumbwa, P., Mushunje, A., Taruvinga, A., Akinyemi, B. E., & Ngarava, S.",
+    "venue": "International Journal of Development and Sustainability, 6(11), 1774–1790",
+    "url": null
+  },
+  {
+    "id": "akinyemi-2017-ijaber-wild-coast",
+    "type": "journal-article",
+    "year": 2017,
+    "title": "Willingness to pay for Wild Coast Nature Reserves conservation through community-based ecotourism projects",
+    "authors": "Akinyemi, B. E., & Mushunje, A.",
+    "venue": "International Journal of Applied Business and Economic Research, 15(16), 57–73",
+    "url": null
+  },
+  {
+    "id": "balogun-2017-cogent-land-fragmentation",
+    "type": "journal-article",
+    "year": 2017,
+    "title": "Land fragmentation effects on technical efficiency of cassava farmers in South-West geopolitical zone, Nigeria",
+    "authors": "Balogun, O. L., & Akinyemi, B. E.",
+    "venue": "Cogent Social Sciences, 3(1), 1387983",
+    "url": "https://doi.org/10.1080/23311886.2017.1387983"
+  },
+  {
+    "id": "akinyemi-2012-gjsfr-social-network",
+    "type": "journal-article",
+    "year": 2012,
+    "title": "Social network among grain sellers: A veritable tool in microcredit delivery in some markets in Ibadan, Oyo State",
+    "authors": "Akinyemi, B. E., Balogun, O. L., & Yusuf, S. A.",
+    "venue": "Global Journal of Science Frontier Research: Agriculture and Biology, 12(1), 27–36",
+    "url": null
+  },
+  {
+    "id": "turpie-2018-bookchapter-predation",
+    "type": "book-chapter",
+    "year": 2018,
+    "title": "The socio-economic impacts of livestock predation and its prevention in South Africa",
+    "authors": "Turpie, J. K., & Akinyemi, B. E.",
+    "venue": "In G. I. H. Kerley, S. L. Wilson, & D. Balfour (Eds.), Livestock predation and its management in South Africa: A scientific assessment (pp. 53–81). Centre for African Conservation Ecology, Nelson Mandela University",
+    "url": null
   }
 ]

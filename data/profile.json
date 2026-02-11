@@ -1,0 +1,97 @@
+import Container from "@/components/Container";
+import profile from "@/data/profile.json";
+
+type Profile = {
+  name: string;
+  currentRole?: string;
+  researchInterest?: string;
+  selectedHighlights?: string[];
+  grantsAndFellowships?: {
+    name: string;
+    role?: string;
+    amountUSD?: number;
+    topic?: string;
+    dates?: string;
+  }[];
+  professionalAffiliations?: string[];
+};
+
+export default function AboutPage() {
+  const p = profile as Profile;
+
+  return (
+    <Container>
+      <section className="py-10">
+        <h1 className="font-[family-name:var(--font-merriweather)] text-3xl">
+          About
+        </h1>
+
+        {p.currentRole && (
+          <p className="mt-4 max-w-3xl text-slate-700">
+            <span className="font-medium text-slate-900">{p.name}</span>
+            {" — "}
+            {p.currentRole}
+          </p>
+        )}
+
+        {p.researchInterest && (
+          <div className="mt-6 rounded-2xl border border-white/60 bg-white/80 p-5 shadow-sm backdrop-blur">
+            <h2 className="font-semibold">Research focus</h2>
+            <p className="mt-2 leading-relaxed text-slate-700">
+              {p.researchInterest}
+            </p>
+          </div>
+        )}
+
+        {p.selectedHighlights && p.selectedHighlights.length > 0 && (
+          <div className="mt-6 rounded-2xl border border-white/60 bg-white/80 p-5 shadow-sm backdrop-blur">
+            <h2 className="font-semibold">Highlights</h2>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-slate-700">
+              {p.selectedHighlights.map((h) => (
+                <li key={h}>{h}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {p.grantsAndFellowships && p.grantsAndFellowships.length > 0 && (
+          <div className="mt-6 rounded-2xl border border-white/60 bg-white/80 p-5 shadow-sm backdrop-blur">
+            <h2 className="font-semibold">Grants & fellowships</h2>
+            <div className="mt-4 space-y-4">
+              {p.grantsAndFellowships.map((g) => (
+                <div key={`${g.name}-${g.dates || ""}`} className="rounded-xl border bg-white p-4">
+                  <p className="font-medium text-slate-900">{g.name}</p>
+                  <p className="mt-1 text-sm text-slate-600">
+                    {g.role ? `${g.role} · ` : ""}
+                    {g.dates ? g.dates : ""}
+                    {typeof g.amountUSD === "number"
+                      ? ` · $${g.amountUSD.toLocaleString()}`
+                      : ""}
+                  </p>
+                  {g.topic && (
+                    <p className="mt-2 text-sm leading-relaxed text-slate-700">
+                      {g.topic}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {p.professionalAffiliations && p.professionalAffiliations.length > 0 && (
+          <div className="mt-6 rounded-2xl border border-white/60 bg-white/80 p-5 shadow-sm backdrop-blur">
+            <h2 className="font-semibold">Professional affiliations</h2>
+            <ul className="mt-3 grid gap-2 text-sm text-slate-700 md:grid-cols-2">
+              {p.professionalAffiliations.map((org) => (
+                <li key={org} className="rounded-xl border bg-white px-3 py-2">
+                  {org}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
+    </Container>
+  );
+}
